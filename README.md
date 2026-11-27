@@ -7,10 +7,11 @@ Python terminal for Qualcomm EDL Streaming mode. Supports HDLC framing, eMMC rea
 
 ## Bugs v1.0
 - 0x23 getstorageinfo command not working on lg g, nexus 4 maybe fixed on next release
-- getstorageinfo supports not all MPRG programmers
-- read supports not all MPRG programmers
 ## Bugs v1.1
 - byte adressing not works, in v1.2 it will be fixed.
+
+## Bugs v1.2
+- no bugs
 
 ## Tested Devices
 
